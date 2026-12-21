@@ -1,0 +1,94 @@
+/* ==========================================================================
+   The Sharded Kingdom – tablet and phone layouts
+   ========================================================================== */
+
+/* Portrait screens: the map keeps its full height and scrolls sideways */
+@media (max-aspect-ratio: 1/1) {
+  .map-stage { height: 100%; }
+}
+
+@media (max-width: 900px) {
+  .create-card { grid-template-columns: 200px 1fr; gap: 18px; padding: 22px; }
+  .create-art img { max-height: 400px; }
+  .world-cols { grid-template-columns: 1fr; gap: 6px; }
+}
+
+@media (max-width: 680px) {
+  /* menu */
+  .menu-shade { background: linear-gradient(0deg, rgba(7,10,28,.95) 0%, rgba(7,10,28,.7) 55%, rgba(7,10,28,.35) 100%); }
+  .menu-content { left: 50%; top: auto; bottom: max(28px, env(safe-area-inset-bottom)); transform: translateX(-50%); text-align: center; }
+  .tagline { letter-spacing: .2em; margin-bottom: 22px; }
+  .menu-spirit { right: 50%; transform: translateX(50%); top: 7vh; bottom: auto; width: 120px; animation: none; }
+  .menu-bg { background-position: 58% 40%; }
+
+  /* create */
+  #screen-create { padding: 14px; place-items: start center; }
+  .create-card { grid-template-columns: 1fr; padding: 20px 18px; }
+  .create-art { height: 190px; overflow: hidden; align-items: flex-start; }
+  .create-art img { max-height: none; height: 420px; animation: none; }
+  .record-grid { grid-template-columns: .4fr 1.3fr 1.3fr .6fr; font-size: .9em; }
+  .form-actions .btn { flex: 1; }
+
+  /* prologue */
+  .story-portrait { height: 52vh; left: -6vw; bottom: 30vh; }
+  .story-spirit { bottom: 48vh; right: 6vw; }
+  .dialogue { bottom: 12px; padding: 28px 18px 14px; }
+  .dialogue-text { font-size: 1em; min-height: 5.6em; }
+
+  /* hud */
+  .hud { padding: max(8px, env(safe-area-inset-top)) 10px 16px; }
+  .hud-player { padding-right: 12px; gap: 8px; }
+  .hud-avatar { width: 40px; height: 40px; }
+  .hud-info { min-width: 92px; }
+  .hud-name { max-width: 110px; font-size: .88em; }
+  .stat { padding: 3px 10px 3px 4px; }
+  .stat img { width: 26px; height: 26px; }
+  .hud-stats { flex-direction: column; gap: 4px; align-items: flex-end; }
+
+  /* dock */
+  .dock { left: 8px; right: 8px; transform: none; justify-content: space-between; gap: 0; padding: 4px; }
+  .dock-btn { min-width: 0; flex: 1; padding: 5px 2px; font-size: .66em; }
+  .dock-btn img { width: 30px; height: 30px; }
+
+  .map-companion { width: 78px; height: 78px; left: 10px; bottom: 88px; }
+  .speech { left: 10px; right: 10px; top: 112px; bottom: auto; width: auto; border-radius: 14px; }
+
+  .hotspot-ring { width: 46px; height: 46px; }
+  .hotspot-label { font-size: .74em; padding: 3px 9px; }
+
+  /* modals become bottom sheets */
+  .modal-overlay { padding: 0; align-items: flex-end; }
+  .modal { width: 100%; max-height: 92vh; border-radius: 18px 18px 0 0; }
+  .modal-head { padding: 14px 16px 10px; }
+  .modal-body { padding: 14px 16px 18px; }
+  .modal-actions { padding: 0 16px max(16px, env(safe-area-inset-bottom)); }
+  .modal-actions .btn { flex: 1; }
+  .world-hero { margin: -14px -16px 12px; aspect-ratio: 16 / 9; }
+  .world-hero-text h2 { font-size: 1.35em; }
+
+  .profile { grid-template-columns: 1fr; }
+  .profile-art { height: 200px; overflow: hidden; align-items: flex-start; }
+  .profile-art img { max-height: none; height: 420px; }
+  .evo .evo-img { height: 110px; }
+  .evo img { max-height: 100px; }
+  .evo b { font-size: .75em; }
+  .help-grid { grid-template-columns: 1fr; }
+  #toast-root { top: max(8px, env(safe-area-inset-top)); right: 10px; left: 10px; width: auto; }
+  .toast { padding: 8px 12px 8px 8px; }
+  .toast img { width: 38px; height: 38px; }
+  .form-actions #btn-create-back { flex: 0 0 auto; }
+}
+
+@media (max-height: 560px) and (orientation: landscape) {
+  .menu-content { top: 50%; }
+  .tagline { margin-bottom: 14px; }
+  .menu-buttons { gap: 8px; }
+  .btn { min-height: 44px; padding: .45em 1.2em; }
+  .menu-footer { display: none; }
+  .dock-btn img { width: 28px; height: 28px; }
+  .dock-btn span { display: none; }
+  .map-companion { width: 70px; height: 70px; bottom: 70px; }
+  .speech { bottom: auto; top: 90px; }
+  .story-portrait { height: 70vh; }
+  .dialogue-text { min-height: 2.6em; }
+}

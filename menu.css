@@ -1,0 +1,114 @@
+/* ==========================================================================
+   The Sharded Kingdom – loading, main menu, create-architect and prologue screens
+   ========================================================================== */
+
+/* ---------- Loading ---------- */
+#screen-loading {
+  display: none; place-items: center;
+  background: radial-gradient(ellipse at center, var(--navy-800), var(--navy-950) 70%);
+}
+#screen-loading.active { display: grid; }
+.loading-box { width: min(360px, 80vw); text-align: center; }
+.loading-spirit { width: 120px; margin: 0 auto 10px; animation: float 3s ease-in-out infinite; filter: drop-shadow(0 0 24px rgba(98,240,255,.5)); }
+.loading-box .progress { margin: 18px 0 10px; }
+.loading-text { color: var(--muted); font-size: .9em; }
+
+/* ---------- Main menu ---------- */
+.menu-bg {
+  position: absolute; inset: -4%;
+  background-size: cover; background-position: center 40%;
+  animation: kenburns 40s ease-in-out infinite alternate;
+}
+@keyframes kenburns { from { transform: scale(1) translate(0, 0); } to { transform: scale(1.08) translate(-1.5%, -1%); } }
+.menu-shade {
+  position: absolute; inset: 0;
+  background:
+    linear-gradient(90deg, rgba(7,10,28,.92) 0%, rgba(7,10,28,.65) 38%, rgba(7,10,28,0) 70%),
+    linear-gradient(0deg, rgba(7,10,28,.75) 0%, rgba(7,10,28,0) 35%);
+}
+.menu-content {
+  position: absolute; top: 50%; left: clamp(24px, 7vw, 120px); transform: translateY(-50%);
+  width: min(560px, calc(100vw - 48px));
+}
+.menu-content .logo { font-size: clamp(3rem, 6.4vw, 6rem); white-space: nowrap; }
+.tagline {
+  font-family: var(--font-display); font-size: clamp(1rem, 2.2vw, 1.4rem);
+  letter-spacing: .32em; text-transform: uppercase; color: var(--cyan-soft);
+  margin: 10px 0 34px; text-shadow: 0 0 16px rgba(98,240,255,.6);
+}
+.menu-buttons { display: flex; flex-direction: column; gap: 12px; max-width: 420px; }
+.menu-buttons .btn { width: 100%; }
+.menu-buttons .btn[hidden] { display: none; }
+.menu-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.menu-grid .btn { min-height: 46px; padding: .5em .8em; font-size: .92em; }
+.menu-grid.odd .btn:last-child { grid-column: 1 / -1; }
+.menu-footer { margin-top: 26px; font-size: .82em; color: var(--muted); }
+.menu-spirit {
+  position: absolute; right: clamp(16px, 9vw, 160px); bottom: 9vh;
+  width: clamp(140px, 17vw, 260px);
+  filter: drop-shadow(0 0 30px rgba(98,240,255,.45));
+  pointer-events: none;
+}
+
+/* ---------- Create Architect ---------- */
+#screen-create { display: none; place-items: center; padding: 24px; overflow-y: auto; }
+#screen-create.active { display: grid; }
+.frame-bg { position: fixed; inset: 0; background-size: cover; background-position: center; }
+.create-card {
+  display: grid; grid-template-columns: 280px 1fr; gap: 28px;
+  width: min(900px, 100%); padding: 28px 32px;
+}
+.create-art {
+  display: flex; align-items: flex-end; justify-content: center;
+  background: radial-gradient(ellipse at 50% 70%, rgba(98,240,255,.22), transparent 65%);
+}
+.create-art img { max-height: 520px; width: auto; filter: drop-shadow(0 10px 30px rgba(0,0,0,.6)); animation: float 6s ease-in-out infinite; }
+.create-fields h2 { margin-bottom: 6px; }
+.record-preview {
+  margin: 6px 0 20px; border: 1px solid var(--line-cyan); border-radius: 10px; overflow: hidden;
+  background: rgba(5, 8, 24, .6); font-size: .9em;
+}
+.record-title { padding: 6px 12px; font-weight: 800; color: var(--cyan); border-bottom: 1px solid var(--line-cyan); }
+.record-title span { color: var(--muted); font-weight: 600; font-size: .85em; }
+.record-grid { display: grid; grid-template-columns: .5fr 1.3fr 1.3fr .7fr; }
+.record-grid span { padding: 6px 12px; border-top: 1px solid rgba(98,240,255,.1); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.record-grid .rh { border-top: 0; color: var(--gold-soft); font-weight: 800; font-size: .85em; }
+.record-grid #preview-name.flash, .record-grid #preview-companion.flash { animation: cell-flash .6s ease; }
+@keyframes cell-flash { from { background: rgba(98,240,255,.35); } to { background: transparent; } }
+.form-actions { display: flex; gap: 12px; justify-content: flex-end; flex-wrap: wrap; }
+
+/* ---------- Prologue ---------- */
+.story-bg { position: absolute; inset: 0; background-size: cover; background-position: center; filter: saturate(.8); transform: scale(1.04); }
+.story-shade { position: absolute; inset: 0; background: linear-gradient(0deg, rgba(7,10,28,.95) 0%, rgba(7,10,28,.55) 45%, rgba(7,10,28,.35) 100%); }
+.story-portrait {
+  position: absolute; left: clamp(0px, 5vw, 90px); bottom: 0;
+  height: min(78vh, 720px); width: auto;
+  filter: drop-shadow(0 0 30px rgba(98,240,255,.25));
+  animation: portrait-in .7s var(--ease) both;
+}
+@keyframes portrait-in { from { opacity: 0; transform: translateX(-30px); } to { opacity: 1; transform: none; } }
+.story-spirit {
+  position: absolute; right: clamp(20px, 10vw, 180px); bottom: 34vh; width: clamp(110px, 12vw, 180px);
+  filter: drop-shadow(0 0 26px rgba(98,240,255,.5)); opacity: 0; transition: opacity .8s;
+}
+.story-spirit.show { opacity: 1; }
+.dialogue {
+  position: absolute; left: 50%; bottom: 28px; transform: translateX(-50%);
+  width: min(860px, calc(100vw - 32px)); padding: 30px 28px 18px;
+}
+.dialogue-name {
+  position: absolute; top: -18px; left: 24px; padding: 6px 18px; border-radius: 10px;
+  background: linear-gradient(180deg, #2c8fb3, #23306e); border: 1px solid var(--gold);
+  font-family: var(--font-display); font-weight: 600; letter-spacing: .06em;
+}
+.dialogue-text { font-size: 1.12em; min-height: 3.4em; margin-bottom: 14px; }
+.dialogue-text b { color: var(--cyan-soft); }
+.dialogue-actions { display: flex; align-items: center; gap: 10px; justify-content: flex-end; }
+.dialogue-count { margin-right: auto; color: var(--muted); font-size: .85em; }
+
+/* Title logo: "The" small above two lines */
+.logo small { display: block; font-size: .3em; letter-spacing: .6em; margin: 0 0 .25em .15em; }
+.menu-content .logo.logo-title { font-size: clamp(2.6rem, 5vw, 4.6rem); letter-spacing: .08em; line-height: 1.02; white-space: normal; }
+.logo-small { font-size: 1.7rem; letter-spacing: .08em; }
+.logo-small small { font-size: .55em; letter-spacing: .4em; }
+@media (max-width: 680px) { .menu-content .logo.logo-title { font-size: 2.5rem; } }
