@@ -1,0 +1,1346 @@
+{
+  "backgrounds/db-panel": {
+    "file": "assets/backgrounds/db-panel.webp",
+    "width": 2688,
+    "height": 1512,
+    "source": "assets/source/group1/Gemini_Generated_Image_90c41f97e4e0731f.jpeg",
+    "crop": null,
+    "processing": "2x: Real-ESRGAN x4plus_anime_6B, colour-matched, 25% blend with Lanczos 2x"
+  },
+  "backgrounds/menu-nexus-tower": {
+    "file": "assets/backgrounds/menu-nexus-tower.webp",
+    "width": 2688,
+    "height": 1512,
+    "source": "assets/source/group1/Gemini_Generated_Image_66ccd15714d93a9c.jpeg",
+    "crop": null,
+    "processing": "2x: Real-ESRGAN x4plus_anime_6B, colour-matched, 25% blend with Lanczos 2x"
+  },
+  "backgrounds/ui-frame": {
+    "file": "assets/backgrounds/ui-frame.webp",
+    "width": 2688,
+    "height": 1512,
+    "source": "assets/source/group1/Gemini_Generated_Image_1181588408fe74bd.jpeg",
+    "crop": null,
+    "processing": "2x: Real-ESRGAN x4plus_anime_6B, colour-matched, 25% blend with Lanczos 2x"
+  },
+  "backgrounds/world-map": {
+    "file": "assets/backgrounds/world-map.webp",
+    "width": 2688,
+    "height": 1512,
+    "source": "assets/source/group1/Gemini_Generated_Image_66ccd15714d93a9c (1).jpeg",
+    "crop": null,
+    "processing": "2x: Real-ESRGAN x4plus_anime_6B, colour-matched, 25% blend with Lanczos 2x"
+  },
+  "characters/enemy-corrupted": {
+    "file": "assets/characters/enemy-corrupted.webp",
+    "width": 542,
+    "height": 548,
+    "source": "assets/source/group2/Gemini_Generated_Image_1771cf99a1565366.png",
+    "crop": [
+      12,
+      174,
+      554,
+      722
+    ]
+  },
+  "characters/npc-automaton": {
+    "file": "assets/characters/npc-automaton.webp",
+    "width": 486,
+    "height": 581,
+    "source": "assets/source/group2/Gemini_Generated_Image_ddab832bd0311d18.png",
+    "crop": [
+      71,
+      99,
+      557,
+      680
+    ]
+  },
+  "characters/npc-elder": {
+    "file": "assets/characters/npc-elder.webp",
+    "width": 374,
+    "height": 778,
+    "source": "assets/source/group2/Gemini_Generated_Image_b92ac89365416335.png",
+    "crop": [
+      723,
+      86,
+      1097,
+      864
+    ]
+  },
+  "characters/npc-guardian": {
+    "file": "assets/characters/npc-guardian.webp",
+    "width": 505,
+    "height": 804,
+    "source": "assets/source/group2/Gemini_Generated_Image_ddab832bd0311d18.png",
+    "crop": [
+      602,
+      43,
+      1107,
+      847
+    ]
+  },
+  "characters/npc-king": {
+    "file": "assets/characters/npc-king.webp",
+    "width": 520,
+    "height": 821,
+    "source": "assets/source/group2/Gemini_Generated_Image_714c822ce8ed615e.png",
+    "crop": [
+      575,
+      23,
+      1095,
+      844
+    ]
+  },
+  "characters/npc-merchant": {
+    "file": "assets/characters/npc-merchant.webp",
+    "width": 488,
+    "height": 801,
+    "source": "assets/source/group2/Gemini_Generated_Image_b92ac89365416335.png",
+    "crop": [
+      77,
+      43,
+      565,
+      844
+    ]
+  },
+  "characters/npc-wizard": {
+    "file": "assets/characters/npc-wizard.webp",
+    "width": 592,
+    "height": 818,
+    "source": "assets/source/group2/Gemini_Generated_Image_714c822ce8ed615e.png",
+    "crop": [
+      0,
+      19,
+      592,
+      837
+    ]
+  },
+  "characters/player-architect": {
+    "file": "assets/characters/player-architect.webp",
+    "width": 675,
+    "height": 900,
+    "source": "assets/source/group1/Gemini_Generated_Image_66ccd15714d93a9c.png",
+    "crop": [
+      0,
+      0,
+      864,
+      1152
+    ]
+  },
+  "companions/spirit-advanced": {
+    "file": "assets/companions/spirit-advanced.webp",
+    "width": 524,
+    "height": 774,
+    "source": "assets/source/group2/Gemini_Generated_Image_7db9db38c6808c98.png",
+    "crop": [
+      0,
+      80,
+      524,
+      854
+    ]
+  },
+  "companions/spirit-baby": {
+    "file": "assets/companions/spirit-baby.webp",
+    "width": 900,
+    "height": 900,
+    "source": "assets/source/group1/Gemini_Generated_Image_66ccd15714d93a9c (1).png",
+    "crop": [
+      0,
+      0,
+      1024,
+      1024
+    ]
+  },
+  "companions/spirit-legendary": {
+    "file": "assets/companions/spirit-legendary.webp",
+    "width": 661,
+    "height": 820,
+    "source": "assets/source/group2/Gemini_Generated_Image_7db9db38c6808c98.png",
+    "crop": [
+      491,
+      44,
+      1152,
+      864
+    ]
+  },
+  "database/crud-create": {
+    "file": "assets/database/crud-create.webp",
+    "width": 299,
+    "height": 434,
+    "source": "assets/source/group2/Gemini_Generated_Image_77216282e2768f84.png",
+    "crop": [
+      0,
+      223,
+      299,
+      657
+    ]
+  },
+  "database/crud-delete": {
+    "file": "assets/database/crud-delete.webp",
+    "width": 269,
+    "height": 302,
+    "source": "assets/source/group2/Gemini_Generated_Image_77216282e2768f84.png",
+    "crop": [
+      864,
+      284,
+      1133,
+      586
+    ]
+  },
+  "database/crud-read": {
+    "file": "assets/database/crud-read.webp",
+    "width": 294,
+    "height": 304,
+    "source": "assets/source/group2/Gemini_Generated_Image_77216282e2768f84.png",
+    "crop": [
+      263,
+      267,
+      557,
+      571
+    ]
+  },
+  "database/crud-update": {
+    "file": "assets/database/crud-update.webp",
+    "width": 308,
+    "height": 364,
+    "source": "assets/source/group2/Gemini_Generated_Image_77216282e2768f84.png",
+    "crop": [
+      575,
+      270,
+      883,
+      634
+    ]
+  },
+  "database/foreign-key": {
+    "file": "assets/database/foreign-key.webp",
+    "width": 900,
+    "height": 900,
+    "source": "assets/source/group1/Gemini_Generated_Image_fbd350438f78b42d (2).png",
+    "crop": [
+      0,
+      0,
+      1024,
+      1024
+    ]
+  },
+  "database/join-portals": {
+    "file": "assets/database/join-portals.webp",
+    "width": 900,
+    "height": 900,
+    "source": "assets/source/group1/Gemini_Generated_Image_614890dade3cd964.png",
+    "crop": [
+      0,
+      0,
+      1024,
+      1024
+    ]
+  },
+  "database/primary-key": {
+    "file": "assets/database/primary-key.webp",
+    "width": 900,
+    "height": 900,
+    "source": "assets/source/group1/Gemini_Generated_Image_fbd350438f78b42d (1).png",
+    "crop": [
+      0,
+      0,
+      1024,
+      1024
+    ]
+  },
+  "database/rune-01": {
+    "file": "assets/database/rune-01.webp",
+    "width": 259,
+    "height": 287,
+    "source": "assets/source/group1/Gemini_Generated_Image_614890dade3cd964 (2).png",
+    "crop": [
+      10,
+      7,
+      269,
+      294
+    ]
+  },
+  "database/rune-02": {
+    "file": "assets/database/rune-02.webp",
+    "width": 234,
+    "height": 237,
+    "source": "assets/source/group1/Gemini_Generated_Image_614890dade3cd964 (2).png",
+    "crop": [
+      311,
+      22,
+      545,
+      259
+    ]
+  },
+  "database/rune-03": {
+    "file": "assets/database/rune-03.webp",
+    "width": 302,
+    "height": 295,
+    "source": "assets/source/group1/Gemini_Generated_Image_614890dade3cd964 (2).png",
+    "crop": [
+      580,
+      0,
+      882,
+      295
+    ]
+  },
+  "database/rune-04": {
+    "file": "assets/database/rune-04.webp",
+    "width": 300,
+    "height": 297,
+    "source": "assets/source/group1/Gemini_Generated_Image_614890dade3cd964 (2).png",
+    "crop": [
+      852,
+      0,
+      1152,
+      297
+    ]
+  },
+  "database/rune-05": {
+    "file": "assets/database/rune-05.webp",
+    "width": 277,
+    "height": 303,
+    "source": "assets/source/group1/Gemini_Generated_Image_614890dade3cd964 (2).png",
+    "crop": [
+      0,
+      279,
+      277,
+      582
+    ]
+  },
+  "database/rune-06": {
+    "file": "assets/database/rune-06.webp",
+    "width": 310,
+    "height": 272,
+    "source": "assets/source/group1/Gemini_Generated_Image_614890dade3cd964 (2).png",
+    "crop": [
+      286,
+      302,
+      596,
+      574
+    ]
+  },
+  "database/rune-07": {
+    "file": "assets/database/rune-07.webp",
+    "width": 275,
+    "height": 273,
+    "source": "assets/source/group1/Gemini_Generated_Image_614890dade3cd964 (2).png",
+    "crop": [
+      579,
+      288,
+      854,
+      561
+    ]
+  },
+  "database/rune-08": {
+    "file": "assets/database/rune-08.webp",
+    "width": 248,
+    "height": 275,
+    "source": "assets/source/group1/Gemini_Generated_Image_614890dade3cd964 (2).png",
+    "crop": [
+      889,
+      270,
+      1137,
+      545
+    ]
+  },
+  "database/rune-09": {
+    "file": "assets/database/rune-09.webp",
+    "width": 256,
+    "height": 283,
+    "source": "assets/source/group1/Gemini_Generated_Image_614890dade3cd964 (2).png",
+    "crop": [
+      0,
+      577,
+      256,
+      860
+    ]
+  },
+  "database/rune-10": {
+    "file": "assets/database/rune-10.webp",
+    "width": 276,
+    "height": 279,
+    "source": "assets/source/group1/Gemini_Generated_Image_614890dade3cd964 (2).png",
+    "crop": [
+      311,
+      585,
+      587,
+      864
+    ]
+  },
+  "database/rune-11": {
+    "file": "assets/database/rune-11.webp",
+    "width": 302,
+    "height": 277,
+    "source": "assets/source/group1/Gemini_Generated_Image_614890dade3cd964 (2).png",
+    "crop": [
+      569,
+      587,
+      871,
+      864
+    ]
+  },
+  "database/rune-12": {
+    "file": "assets/database/rune-12.webp",
+    "width": 297,
+    "height": 275,
+    "source": "assets/source/group1/Gemini_Generated_Image_614890dade3cd964 (2).png",
+    "crop": [
+      853,
+      589,
+      1150,
+      864
+    ]
+  },
+  "database/scroll-1": {
+    "file": "assets/database/scroll-1.webp",
+    "width": 445,
+    "height": 488,
+    "source": "assets/source/group1/Gemini_Generated_Image_90c41f97e4e0731f (1).png",
+    "crop": [
+      0,
+      0,
+      445,
+      488
+    ]
+  },
+  "database/scroll-2": {
+    "file": "assets/database/scroll-2.webp",
+    "width": 455,
+    "height": 457,
+    "source": "assets/source/group1/Gemini_Generated_Image_90c41f97e4e0731f (1).png",
+    "crop": [
+      308,
+      0,
+      763,
+      457
+    ]
+  },
+  "database/scroll-3": {
+    "file": "assets/database/scroll-3.webp",
+    "width": 450,
+    "height": 399,
+    "source": "assets/source/group1/Gemini_Generated_Image_90c41f97e4e0731f (1).png",
+    "crop": [
+      679,
+      32,
+      1129,
+      431
+    ]
+  },
+  "database/scroll-4": {
+    "file": "assets/database/scroll-4.webp",
+    "width": 512,
+    "height": 513,
+    "source": "assets/source/group1/Gemini_Generated_Image_90c41f97e4e0731f (1).png",
+    "crop": [
+      0,
+      346,
+      512,
+      859
+    ]
+  },
+  "database/scroll-5": {
+    "file": "assets/database/scroll-5.webp",
+    "width": 448,
+    "height": 445,
+    "source": "assets/source/group1/Gemini_Generated_Image_90c41f97e4e0731f (1).png",
+    "crop": [
+      346,
+      419,
+      794,
+      864
+    ]
+  },
+  "database/scroll-6": {
+    "file": "assets/database/scroll-6.webp",
+    "width": 398,
+    "height": 396,
+    "source": "assets/source/group1/Gemini_Generated_Image_90c41f97e4e0731f (1).png",
+    "crop": [
+      718,
+      439,
+      1116,
+      835
+    ]
+  },
+  "database/type-date": {
+    "file": "assets/database/type-date.webp",
+    "width": 315,
+    "height": 340,
+    "source": "assets/source/group1/Gemini_Generated_Image_90c41f97e4e0731f (2).png",
+    "crop": [
+      514,
+      185,
+      829,
+      525
+    ]
+  },
+  "database/type-image": {
+    "file": "assets/database/type-image.webp",
+    "width": 323,
+    "height": 407,
+    "source": "assets/source/group1/Gemini_Generated_Image_90c41f97e4e0731f (2).png",
+    "crop": [
+      1021,
+      177,
+      1344,
+      584
+    ]
+  },
+  "database/type-number": {
+    "file": "assets/database/type-number.webp",
+    "width": 281,
+    "height": 326,
+    "source": "assets/source/group1/Gemini_Generated_Image_90c41f97e4e0731f (2).png",
+    "crop": [
+      272,
+      180,
+      553,
+      506
+    ]
+  },
+  "database/type-relation": {
+    "file": "assets/database/type-relation.webp",
+    "width": 307,
+    "height": 341,
+    "source": "assets/source/group1/Gemini_Generated_Image_90c41f97e4e0731f (2).png",
+    "crop": [
+      777,
+      215,
+      1084,
+      556
+    ]
+  },
+  "database/type-text": {
+    "file": "assets/database/type-text.webp",
+    "width": 314,
+    "height": 395,
+    "source": "assets/source/group1/Gemini_Generated_Image_90c41f97e4e0731f (2).png",
+    "crop": [
+      0,
+      185,
+      314,
+      580
+    ]
+  },
+  "effects/corruption": {
+    "file": "assets/effects/corruption.webp",
+    "width": 537,
+    "height": 643,
+    "source": "assets/source/group2/Gemini_Generated_Image_1771cf99a1565366.png",
+    "crop": [
+      591,
+      128,
+      1128,
+      771
+    ]
+  },
+  "icons/achievement": {
+    "file": "assets/icons/achievement.webp",
+    "width": 150,
+    "height": 150,
+    "source": "assets/source/group1/Gemini_Generated_Image_1181588408fe74bd (1).jpeg",
+    "crop": [
+      500,
+      438,
+      650,
+      588
+    ]
+  },
+  "icons/coins": {
+    "file": "assets/icons/coins.webp",
+    "width": 150,
+    "height": 150,
+    "source": "assets/source/group1/Gemini_Generated_Image_1181588408fe74bd (1).jpeg",
+    "crop": [
+      68,
+      636,
+      218,
+      786
+    ]
+  },
+  "icons/companion": {
+    "file": "assets/icons/companion.webp",
+    "width": 150,
+    "height": 150,
+    "source": "assets/source/group1/Gemini_Generated_Image_1181588408fe74bd (1).jpeg",
+    "crop": [
+      932,
+      239,
+      1082,
+      389
+    ]
+  },
+  "icons/database": {
+    "file": "assets/icons/database.webp",
+    "width": 150,
+    "height": 150,
+    "source": "assets/source/group1/Gemini_Generated_Image_1181588408fe74bd (1).jpeg",
+    "crop": [
+      68,
+      239,
+      218,
+      389
+    ]
+  },
+  "icons/energy": {
+    "file": "assets/icons/energy.webp",
+    "width": 150,
+    "height": 150,
+    "source": "assets/source/group1/Gemini_Generated_Image_1181588408fe74bd (1).jpeg",
+    "crop": [
+      500,
+      636,
+      650,
+      786
+    ]
+  },
+  "icons/experience": {
+    "file": "assets/icons/experience.webp",
+    "width": 150,
+    "height": 150,
+    "source": "assets/source/group1/Gemini_Generated_Image_1181588408fe74bd (1).jpeg",
+    "crop": [
+      932,
+      438,
+      1082,
+      588
+    ]
+  },
+  "icons/health": {
+    "file": "assets/icons/health.webp",
+    "width": 150,
+    "height": 150,
+    "source": "assets/source/group1/Gemini_Generated_Image_1181588408fe74bd (1).jpeg",
+    "crop": [
+      284,
+      636,
+      434,
+      786
+    ]
+  },
+  "icons/help": {
+    "file": "assets/icons/help.webp",
+    "width": 150,
+    "height": 150,
+    "source": "assets/source/group1/Gemini_Generated_Image_1181588408fe74bd (1).jpeg",
+    "crop": [
+      932,
+      636,
+      1082,
+      786
+    ]
+  },
+  "icons/home": {
+    "file": "assets/icons/home.webp",
+    "width": 150,
+    "height": 150,
+    "source": "assets/source/group1/Gemini_Generated_Image_1181588408fe74bd (1).jpeg",
+    "crop": [
+      68,
+      41,
+      218,
+      191
+    ]
+  },
+  "icons/inventory": {
+    "file": "assets/icons/inventory.webp",
+    "width": 150,
+    "height": 150,
+    "source": "assets/source/group1/Gemini_Generated_Image_1181588408fe74bd (1).jpeg",
+    "crop": [
+      716,
+      41,
+      866,
+      191
+    ]
+  },
+  "icons/knowledge": {
+    "file": "assets/icons/knowledge.webp",
+    "width": 150,
+    "height": 150,
+    "source": "assets/source/group1/Gemini_Generated_Image_1181588408fe74bd (1).jpeg",
+    "crop": [
+      716,
+      239,
+      866,
+      389
+    ]
+  },
+  "icons/level": {
+    "file": "assets/icons/level.webp",
+    "width": 150,
+    "height": 150,
+    "source": "assets/source/group1/Gemini_Generated_Image_1181588408fe74bd (1).jpeg",
+    "crop": [
+      716,
+      438,
+      866,
+      588
+    ]
+  },
+  "icons/profile": {
+    "file": "assets/icons/profile.webp",
+    "width": 150,
+    "height": 150,
+    "source": "assets/source/group1/Gemini_Generated_Image_1181588408fe74bd (1).jpeg",
+    "crop": [
+      500,
+      41,
+      650,
+      191
+    ]
+  },
+  "icons/quest": {
+    "file": "assets/icons/quest.webp",
+    "width": 150,
+    "height": 150,
+    "source": "assets/source/group1/Gemini_Generated_Image_1181588408fe74bd (1).jpeg",
+    "crop": [
+      932,
+      41,
+      1082,
+      191
+    ]
+  },
+  "icons/search": {
+    "file": "assets/icons/search.webp",
+    "width": 150,
+    "height": 150,
+    "source": "assets/source/group1/Gemini_Generated_Image_1181588408fe74bd (1).jpeg",
+    "crop": [
+      500,
+      239,
+      650,
+      389
+    ]
+  },
+  "icons/security": {
+    "file": "assets/icons/security.webp",
+    "width": 150,
+    "height": 150,
+    "source": "assets/source/group1/Gemini_Generated_Image_1181588408fe74bd (1).jpeg",
+    "crop": [
+      716,
+      636,
+      866,
+      786
+    ]
+  },
+  "icons/settings": {
+    "file": "assets/icons/settings.webp",
+    "width": 150,
+    "height": 150,
+    "source": "assets/source/group1/Gemini_Generated_Image_1181588408fe74bd (1).jpeg",
+    "crop": [
+      68,
+      438,
+      218,
+      588
+    ]
+  },
+  "icons/sound": {
+    "file": "assets/icons/sound.webp",
+    "width": 150,
+    "height": 150,
+    "source": "assets/source/group1/Gemini_Generated_Image_1181588408fe74bd (1).jpeg",
+    "crop": [
+      284,
+      438,
+      434,
+      588
+    ]
+  },
+  "icons/sql": {
+    "file": "assets/icons/sql.webp",
+    "width": 150,
+    "height": 150,
+    "source": "assets/source/group1/Gemini_Generated_Image_1181588408fe74bd (1).jpeg",
+    "crop": [
+      284,
+      239,
+      434,
+      389
+    ]
+  },
+  "icons/world-map": {
+    "file": "assets/icons/world-map.webp",
+    "width": 150,
+    "height": 150,
+    "source": "assets/source/group1/Gemini_Generated_Image_1181588408fe74bd (1).jpeg",
+    "crop": [
+      284,
+      41,
+      434,
+      191
+    ]
+  },
+  "objects/chest-closed": {
+    "file": "assets/objects/chest-closed.webp",
+    "width": 492,
+    "height": 519,
+    "source": "assets/source/group2/Gemini_Generated_Image_5124728463f01e49.png",
+    "crop": [
+      57,
+      206,
+      549,
+      725
+    ]
+  },
+  "objects/chest-open": {
+    "file": "assets/objects/chest-open.webp",
+    "width": 525,
+    "height": 567,
+    "source": "assets/source/group2/Gemini_Generated_Image_5124728463f01e49.png",
+    "crop": [
+      598,
+      158,
+      1123,
+      725
+    ]
+  },
+  "objects/storage-archive": {
+    "file": "assets/objects/storage-archive.webp",
+    "width": 419,
+    "height": 571,
+    "source": "assets/source/group2/Gemini_Generated_Image_5da87247d9dc1164.png",
+    "crop": [
+      733,
+      151,
+      1152,
+      722
+    ]
+  },
+  "objects/storage-capsule": {
+    "file": "assets/objects/storage-capsule.webp",
+    "width": 298,
+    "height": 412,
+    "source": "assets/source/group2/Gemini_Generated_Image_5da87247d9dc1164.png",
+    "crop": [
+      0,
+      305,
+      298,
+      717
+    ]
+  },
+  "objects/storage-cube": {
+    "file": "assets/objects/storage-cube.webp",
+    "width": 411,
+    "height": 404,
+    "source": "assets/source/group2/Gemini_Generated_Image_5da87247d9dc1164.png",
+    "crop": [
+      279,
+      280,
+      690,
+      684
+    ]
+  },
+  "objects/w1-archive": {
+    "file": "assets/objects/w1-archive.webp",
+    "width": 369,
+    "height": 392,
+    "source": "assets/source/group1/Gemini_Generated_Image_1474e7f16c75eb05.png",
+    "crop": [
+      761,
+      0,
+      1130,
+      392
+    ]
+  },
+  "objects/w1-cottage": {
+    "file": "assets/objects/w1-cottage.webp",
+    "width": 409,
+    "height": 488,
+    "source": "assets/source/group1/Gemini_Generated_Image_1474e7f16c75eb05.png",
+    "crop": [
+      374,
+      0,
+      783,
+      488
+    ]
+  },
+  "objects/w1-mill": {
+    "file": "assets/objects/w1-mill.webp",
+    "width": 563,
+    "height": 449,
+    "source": "assets/source/group1/Gemini_Generated_Image_1474e7f16c75eb05.png",
+    "crop": [
+      51,
+      415,
+      614,
+      864
+    ]
+  },
+  "objects/w1-shop": {
+    "file": "assets/objects/w1-shop.webp",
+    "width": 403,
+    "height": 332,
+    "source": "assets/source/group1/Gemini_Generated_Image_1474e7f16c75eb05.png",
+    "crop": [
+      0,
+      55,
+      403,
+      387
+    ]
+  },
+  "objects/w1-town-hall": {
+    "file": "assets/objects/w1-town-hall.webp",
+    "width": 547,
+    "height": 463,
+    "source": "assets/source/group1/Gemini_Generated_Image_1474e7f16c75eb05.png",
+    "crop": [
+      596,
+      369,
+      1143,
+      832
+    ]
+  },
+  "objects/w2-shelf-1": {
+    "file": "assets/objects/w2-shelf-1.webp",
+    "width": 311,
+    "height": 403,
+    "source": "assets/source/group1/Gemini_Generated_Image_90c41f97e4e0731f.png",
+    "crop": [
+      451,
+      31,
+      762,
+      434
+    ]
+  },
+  "objects/w2-shelf-2": {
+    "file": "assets/objects/w2-shelf-2.webp",
+    "width": 345,
+    "height": 345,
+    "source": "assets/source/group1/Gemini_Generated_Image_90c41f97e4e0731f.png",
+    "crop": [
+      807,
+      93,
+      1152,
+      438
+    ]
+  },
+  "objects/w2-shelf-3": {
+    "file": "assets/objects/w2-shelf-3.webp",
+    "width": 370,
+    "height": 826,
+    "source": "assets/source/group1/Gemini_Generated_Image_90c41f97e4e0731f.png",
+    "crop": [
+      46,
+      15,
+      416,
+      841
+    ]
+  },
+  "objects/w2-shelf-4": {
+    "file": "assets/objects/w2-shelf-4.webp",
+    "width": 250,
+    "height": 410,
+    "source": "assets/source/group1/Gemini_Generated_Image_90c41f97e4e0731f.png",
+    "crop": [
+      474,
+      436,
+      724,
+      846
+    ]
+  },
+  "objects/w2-shelf-5": {
+    "file": "assets/objects/w2-shelf-5.webp",
+    "width": 361,
+    "height": 416,
+    "source": "assets/source/group1/Gemini_Generated_Image_90c41f97e4e0731f.png",
+    "crop": [
+      755,
+      430,
+      1116,
+      846
+    ]
+  },
+  "objects/w3-bridge-1": {
+    "file": "assets/objects/w3-bridge-1.webp",
+    "width": 483,
+    "height": 314,
+    "source": "assets/source/group1/Gemini_Generated_Image_fbd350438f78b42d.png",
+    "crop": [
+      0,
+      0,
+      483,
+      314
+    ]
+  },
+  "objects/w3-bridge-2": {
+    "file": "assets/objects/w3-bridge-2.webp",
+    "width": 707,
+    "height": 442,
+    "source": "assets/source/group1/Gemini_Generated_Image_fbd350438f78b42d.png",
+    "crop": [
+      204,
+      83,
+      911,
+      525
+    ]
+  },
+  "objects/w3-bridge-3": {
+    "file": "assets/objects/w3-bridge-3.webp",
+    "width": 875,
+    "height": 522,
+    "source": "assets/source/group1/Gemini_Generated_Image_fbd350438f78b42d.png",
+    "crop": [
+      241,
+      333,
+      1116,
+      855
+    ]
+  },
+  "objects/w4-door-1": {
+    "file": "assets/objects/w4-door-1.webp",
+    "width": 345,
+    "height": 458,
+    "source": "assets/source/group1/Gemini_Generated_Image_614890dade3cd964 (1).png",
+    "crop": [
+      32,
+      223,
+      377,
+      681
+    ]
+  },
+  "objects/w4-door-2": {
+    "file": "assets/objects/w4-door-2.webp",
+    "width": 423,
+    "height": 547,
+    "source": "assets/source/group1/Gemini_Generated_Image_614890dade3cd964 (1).png",
+    "crop": [
+      369,
+      196,
+      792,
+      743
+    ]
+  },
+  "objects/w4-door-3": {
+    "file": "assets/objects/w4-door-3.webp",
+    "width": 367,
+    "height": 528,
+    "source": "assets/source/group1/Gemini_Generated_Image_614890dade3cd964 (1).png",
+    "crop": [
+      767,
+      216,
+      1134,
+      744
+    ]
+  },
+  "objects/w5-processor": {
+    "file": "assets/objects/w5-processor.webp",
+    "width": 403,
+    "height": 444,
+    "source": "assets/source/group2/Gemini_Generated_Image_cd57061ee8526e70.png",
+    "crop": [
+      0,
+      196,
+      403,
+      640
+    ]
+  },
+  "objects/w5-update-station": {
+    "file": "assets/objects/w5-update-station.webp",
+    "width": 406,
+    "height": 393,
+    "source": "assets/source/group2/Gemini_Generated_Image_cd57061ee8526e70.png",
+    "crop": [
+      375,
+      233,
+      781,
+      626
+    ]
+  },
+  "objects/w5-validator": {
+    "file": "assets/objects/w5-validator.webp",
+    "width": 358,
+    "height": 385,
+    "source": "assets/source/group2/Gemini_Generated_Image_cd57061ee8526e70.png",
+    "crop": [
+      794,
+      241,
+      1152,
+      626
+    ]
+  },
+  "objects/w6-backup-vault": {
+    "file": "assets/objects/w6-backup-vault.webp",
+    "width": 573,
+    "height": 721,
+    "source": "assets/source/group2/Gemini_Generated_Image_65d2998680bc847e.png",
+    "crop": [
+      557,
+      82,
+      1130,
+      803
+    ]
+  },
+  "objects/w6-nexus-crystal": {
+    "file": "assets/objects/w6-nexus-crystal.webp",
+    "width": 536,
+    "height": 797,
+    "source": "assets/source/group2/Gemini_Generated_Image_65d2998680bc847e.png",
+    "crop": [
+      11,
+      0,
+      547,
+      797
+    ]
+  },
+  "objects/w6-tower-defense": {
+    "file": "assets/objects/w6-tower-defense.webp",
+    "width": 382,
+    "height": 671,
+    "source": "assets/source/group2/Gemini_Generated_Image_fccc63782aa7cd1e.png",
+    "crop": [
+      752,
+      67,
+      1134,
+      738
+    ]
+  },
+  "objects/w6-tower-shield": {
+    "file": "assets/objects/w6-tower-shield.webp",
+    "width": 395,
+    "height": 623,
+    "source": "assets/source/group2/Gemini_Generated_Image_fccc63782aa7cd1e.png",
+    "crop": [
+      378,
+      119,
+      773,
+      742
+    ]
+  },
+  "objects/w6-tower-watch": {
+    "file": "assets/objects/w6-tower-watch.webp",
+    "width": 400,
+    "height": 645,
+    "source": "assets/source/group2/Gemini_Generated_Image_fccc63782aa7cd1e.png",
+    "crop": [
+      0,
+      97,
+      400,
+      742
+    ]
+  },
+  "rewards/crystal-01": {
+    "file": "assets/rewards/crystal-01.webp",
+    "width": 277,
+    "height": 290,
+    "source": "assets/source/group1/Gemini_Generated_Image_1474e7f16c75eb05 (2).png",
+    "crop": [
+      0,
+      9,
+      277,
+      299
+    ]
+  },
+  "rewards/crystal-02": {
+    "file": "assets/rewards/crystal-02.webp",
+    "width": 305,
+    "height": 309,
+    "source": "assets/source/group1/Gemini_Generated_Image_1474e7f16c75eb05 (2).png",
+    "crop": [
+      283,
+      0,
+      588,
+      309
+    ]
+  },
+  "rewards/crystal-03": {
+    "file": "assets/rewards/crystal-03.webp",
+    "width": 285,
+    "height": 296,
+    "source": "assets/source/group1/Gemini_Generated_Image_1474e7f16c75eb05 (2).png",
+    "crop": [
+      570,
+      12,
+      855,
+      308
+    ]
+  },
+  "rewards/crystal-04": {
+    "file": "assets/rewards/crystal-04.webp",
+    "width": 297,
+    "height": 302,
+    "source": "assets/source/group1/Gemini_Generated_Image_1474e7f16c75eb05 (2).png",
+    "crop": [
+      853,
+      0,
+      1150,
+      302
+    ]
+  },
+  "rewards/crystal-05": {
+    "file": "assets/rewards/crystal-05.webp",
+    "width": 299,
+    "height": 323,
+    "source": "assets/source/group1/Gemini_Generated_Image_1474e7f16c75eb05 (2).png",
+    "crop": [
+      0,
+      271,
+      299,
+      594
+    ]
+  },
+  "rewards/crystal-06": {
+    "file": "assets/rewards/crystal-06.webp",
+    "width": 327,
+    "height": 315,
+    "source": "assets/source/group1/Gemini_Generated_Image_1474e7f16c75eb05 (2).png",
+    "crop": [
+      268,
+      278,
+      595,
+      593
+    ]
+  },
+  "rewards/crystal-07": {
+    "file": "assets/rewards/crystal-07.webp",
+    "width": 309,
+    "height": 328,
+    "source": "assets/source/group1/Gemini_Generated_Image_1474e7f16c75eb05 (2).png",
+    "crop": [
+      564,
+      274,
+      873,
+      602
+    ]
+  },
+  "rewards/crystal-08": {
+    "file": "assets/rewards/crystal-08.webp",
+    "width": 295,
+    "height": 312,
+    "source": "assets/source/group1/Gemini_Generated_Image_1474e7f16c75eb05 (2).png",
+    "crop": [
+      856,
+      280,
+      1151,
+      592
+    ]
+  },
+  "rewards/crystal-09": {
+    "file": "assets/rewards/crystal-09.webp",
+    "width": 300,
+    "height": 315,
+    "source": "assets/source/group1/Gemini_Generated_Image_1474e7f16c75eb05 (2).png",
+    "crop": [
+      0,
+      549,
+      300,
+      864
+    ]
+  },
+  "rewards/crystal-10": {
+    "file": "assets/rewards/crystal-10.webp",
+    "width": 289,
+    "height": 301,
+    "source": "assets/source/group1/Gemini_Generated_Image_1474e7f16c75eb05 (2).png",
+    "crop": [
+      276,
+      563,
+      565,
+      864
+    ]
+  },
+  "rewards/crystal-11": {
+    "file": "assets/rewards/crystal-11.webp",
+    "width": 318,
+    "height": 294,
+    "source": "assets/source/group1/Gemini_Generated_Image_1474e7f16c75eb05 (2).png",
+    "crop": [
+      568,
+      570,
+      886,
+      864
+    ]
+  },
+  "rewards/crystal-12": {
+    "file": "assets/rewards/crystal-12.webp",
+    "width": 295,
+    "height": 306,
+    "source": "assets/source/group1/Gemini_Generated_Image_1474e7f16c75eb05 (2).png",
+    "crop": [
+      857,
+      558,
+      1152,
+      864
+    ]
+  },
+  "rewards/crystal-galaxy": {
+    "file": "assets/rewards/crystal-galaxy.webp",
+    "width": 900,
+    "height": 900,
+    "source": "assets/source/group1/Gemini_Generated_Image_1474e7f16c75eb05 (1).png",
+    "crop": [
+      0,
+      0,
+      1024,
+      1024
+    ]
+  },
+  "worlds/w1-village-overview": {
+    "file": "assets/worlds/w1-village-overview.webp",
+    "width": 2688,
+    "height": 1512,
+    "source": "assets/source/group1/Gemini_Generated_Image_1181588408fe74bd (2).jpeg",
+    "crop": null,
+    "processing": "2x: Real-ESRGAN x4plus_anime_6B, colour-matched, 25% blend with Lanczos 2x"
+  },
+  "worlds/w1-village-square": {
+    "file": "assets/worlds/w1-village-square.webp",
+    "width": 2688,
+    "height": 1512,
+    "source": "assets/source/group1/Gemini_Generated_Image_1181588408fe74bd (3).jpeg",
+    "crop": null,
+    "processing": "2x: Real-ESRGAN x4plus_anime_6B, colour-matched, 25% blend with Lanczos 2x"
+  },
+  "worlds/w2-library": {
+    "file": "assets/worlds/w2-library.webp",
+    "width": 2688,
+    "height": 1512,
+    "source": "assets/source/group1/Gemini_Generated_Image_1474e7f16c75eb05.jpeg",
+    "crop": null,
+    "processing": "2x: Real-ESRGAN x4plus_anime_6B, colour-matched, 25% blend with Lanczos 2x"
+  },
+  "worlds/w3-islands": {
+    "file": "assets/worlds/w3-islands.webp",
+    "width": 2688,
+    "height": 1512,
+    "source": "assets/source/group1/Gemini_Generated_Image_fbd350438f78b42d.jpeg",
+    "crop": null,
+    "processing": "2x: Real-ESRGAN x4plus_anime_6B, colour-matched, 25% blend with Lanczos 2x"
+  },
+  "worlds/w4-dungeon": {
+    "file": "assets/worlds/w4-dungeon.webp",
+    "width": 2688,
+    "height": 1512,
+    "source": "assets/source/group1/Gemini_Generated_Image_614890dade3cd964.jpeg",
+    "crop": null,
+    "processing": "2x: Real-ESRGAN x4plus_anime_6B, colour-matched, 25% blend with Lanczos 2x"
+  },
+  "worlds/w5-laboratory": {
+    "file": "assets/worlds/w5-laboratory.webp",
+    "width": 2688,
+    "height": 1512,
+    "source": "assets/source/group2/Gemini_Generated_Image_4a3b4a30a3ab101b.jpeg",
+    "crop": null,
+    "processing": "2x: Real-ESRGAN x4plus_anime_6B, colour-matched, 25% blend with Lanczos 2x"
+  },
+  "worlds/w6-fortress": {
+    "file": "assets/worlds/w6-fortress.webp",
+    "width": 2688,
+    "height": 1512,
+    "source": "assets/source/group2/Gemini_Generated_Image_7fa1560ff5235a18.jpeg",
+    "crop": null,
+    "processing": "2x: Real-ESRGAN x4plus_anime_6B, colour-matched, 25% blend with Lanczos 2x"
+  },
+  "worlds/w6-fortress-corrupted": {
+    "file": "assets/worlds/w6-fortress-corrupted.webp",
+    "width": 2688,
+    "height": 1512,
+    "source": "assets/source/group2/Gemini_Generated_Image_db954032d0c83759.jpeg",
+    "crop": null,
+    "processing": "2x: Real-ESRGAN x4plus_anime_6B, colour-matched, 25% blend with Lanczos 2x"
+  }
+}
